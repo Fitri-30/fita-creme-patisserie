@@ -1,0 +1,142 @@
+:root {
+  --cocoa-dark: #4a2c2a;
+  --caramel-main: #8d5b4c;
+  --cream-light: #f3e9dc;
+  --vanilla-bg: #fffcf7;
+  --berry-accent: #c96a7b;
+  --berry-soft: #fce8ec;
+  --text-dark: #2f2424;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  background-color: var(--vanilla-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: rgba(255, 252, 247, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #efe5d8;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  color: var(--cocoa-dark) !important;
+  letter-spacing: -0.4px;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: var(--text-dark) !important;
+  margin: 0 6px;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--berry-accent) !important;
+}
+
+/* Buttons */
+.btn-patisserie {
+  background-color: var(--cocoa-dark);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 26px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-patisserie:hover {
+  background-color: var(--caramel-main);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(74, 44, 42, 0.25);
+}
+
+.btn-outline-patisserie {
+  border: 2px solid var(--cocoa-dark);
+  color: var(--cocoa-dark);
+  border-radius: 50px;
+  padding: 9px 24px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-patisserie:hover {
+  background-color: var(--cocoa-dark);
+  color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #fffcf7 0%, #f7ede2 55%, var(--berry-soft) 100%);
+  padding: 80px 0 70px;
+  border-bottom: 1px solid #efe5d8;
+}
+
+.badge-soft {
+  background-color: var(--berry-soft);
+  color: var(--berry-accent);
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+}
+
+/* Cards */
+.card-dessert {
+  background: #ffffff;
+  border: 1px solid #f0e6d8;
+  border-radius: 18px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.card-dessert:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(74, 44, 42, 0.1);
+}
+
+.icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--berry-soft);
+  color: var(--berry-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+/* Summary Sticky Box */
+.summary-box {
+  background-color: #ffffff;
+  border: 2px solid var(--cream-light);
+  border-radius: 20px;
+  padding: 26px;
+  position: sticky;
+  top: 90px;
+}
+
+.price-highlight {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--cocoa-dark);
+}
+
+/* Footer */
+.footer-custom {
+  background-color: var(--cocoa-dark);
+  color: #fdf6ee;
+  padding: 40px 0 24px;
+  margin-top: 70px;
+}
