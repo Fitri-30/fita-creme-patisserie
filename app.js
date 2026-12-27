@@ -1,4 +1,4 @@
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwb6Kwtt2FroEcBKnzOt8yzVpVIVLSrgxnHMF2FWyj-bpFwsX4hXehN4sVQ50Jv34Akiw/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz3dq0F-46XtlG4NBU9trxGEKGVcwPBxkwdLbV0T8BSn8uEq1lTkjmPySl-W5W8rcDDPQ/exec";
 
 // Daftar harga dasar dessert & paket
 const HARGA_DESSERT = {
